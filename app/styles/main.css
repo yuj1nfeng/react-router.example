@@ -1,0 +1,53 @@
+.ant-table-tbody .strip-table-row-alt > td {
+  background: #f7f7f7 !important; /* 更柔和的条纹色 */
+}
+
+.table-row-hover {
+  transition: all 0.3s ease-in-out;
+}
+
+.table-row-hover:hover {
+  background-color: #e8f1f8 !important; /* 典雅的蓝灰色 */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transform: translateY(-1px);
+  animation: elegantBgChange 0.3s forwards;
+}
+
+@keyframes elegantBgChange {
+  0% {
+    background-color: #ffffff;
+  }
+  100% {
+    background-color: #e8f1f8;
+  }
+}
+
+.action-cell {
+  /*    background-color: red !important;*/
+}
+
+.ant-btn-primary:not([disabled]):not(.ant-btn-dangerous) {
+  position: relative;
+}
+
+.ant-btn-primary:not([disabled]):not(.ant-btn-dangerous) > span {
+  position: relative;
+}
+
+.ant-btn-primary:not([disabled]):not(.ant-btn-dangerous)::before {
+  content: '';
+  background: linear-gradient(135deg, #6253e1, #04befe);
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  bottom: -1px;
+  left: -1px;
+  opacity: 1;
+  transition: all 0.3s;
+  border-radius: inherit;
+}
+
+.ant-btn-primary:not([disabled]):not(.ant-btn-dangerous):hover::before {
+  opacity: 0;
+}
